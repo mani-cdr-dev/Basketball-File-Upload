@@ -1,0 +1,6 @@
+{
+  "name": "Upload Files — Basketball Shot Uploader",
+  "description": "Interactive minimalist file upload interface where files arc through a basketball hoop and net with GSAP animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
